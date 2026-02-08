@@ -1,150 +1,124 @@
-🎵 Advanced Media Player (Circular Doubly Linked List Based)
-📌 Project Overview
+# 🎵 Advanced Media Player
 
-This project is a responsive web-based media player that supports both MP3 audio and MP4 video playback. The player is built using HTML, CSS, and JavaScript and implements an advanced Circular Doubly Linked List data structure to efficiently manage and navigate the playlist.
+A responsive web-based media player that supports **MP3 audio** and **MP4 video playback**, built using **HTML, CSS, and JavaScript**.  
+This project demonstrates the real-world application of **Circular Doubly Linked List** for dynamic playlist management.
 
-Unlike traditional array-based playlist management, this project demonstrates how linked list concepts can be applied in real-world UI applications.
+---
 
-🚀 Features
-🎧 Media Playback
+## 🚀 Features
 
-Supports MP3 Audio Files
+### 🎧 Media Playback
+- Supports MP3 Audio Files
+- Supports MP4 Video Files
+- Automatic switching between audio and video players
+- Auto-play next media when current media ends
+- Circular playlist looping
 
-Supports MP4 Video Files
+---
 
-Automatic switching between audio and video players
+### 📂 Playlist Management
+- Upload multiple media files from local system
+- Dynamic playlist creation
+- Delete songs/videos from playlist
+- Rearrange playlist order (Move Up / Move Down)
+- Select any media to play instantly
+- Rename playlist dynamically
 
-Auto-play next song when current media ends
+---
 
-Circular playback (playlist loops automatically)
+### 🔄 Circular Doubly Linked List Implementation
+Each media file is stored as a node containing:
 
-📂 Playlist Management
+- Media name
+- Media file URL
+- Next pointer
+- Previous pointer
 
-Upload multiple media files from local system
+This enables:
+- Forward and backward navigation
+- Continuous looping playback
+- Efficient node insertion and deletion
+- Dynamic playlist reordering
 
-Dynamic playlist creation
+---
 
-Delete songs from playlist
+### 🖥 User Interface Features
+- Dark themed modern UI
+- Responsive layout (Desktop, Tablet, Mobile supported)
+- Queue highlighting for currently playing media
+- Rotating playlist order display
+- Playback indicator for active media
 
-Rearrange songs (Move Up / Move Down)
+---
 
-Select any song to play instantly
+## 🧠 Data Structures Used
 
-Playlist renaming feature
+### Circular Doubly Linked List
+Used to manage playlist efficiently.
 
-🔄 Circular Doubly Linked List Implementation
+Benefits:
+- Bidirectional traversal
+- Infinite playlist looping
+- Fast insertion and deletion
+- Maintains order dynamically
 
-Each media file is stored as a node
+---
 
-Nodes contain:
+## 📱 Responsive Design
+The application adapts to different screen sizes using:
 
-Media name
+- Flexbox Layout
+- CSS Media Queries
+- Mobile-friendly controls
 
-Media file URL
+---
 
-Next pointer
+## 🛠 Technologies Used
 
-Previous pointer
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- HTML Media API
+- DOM Manipulation
 
-Enables:
+---
 
-Efficient forward navigation
+## ⚙ How To Use
 
-Efficient backward navigation
+1. Download or clone this repository.
+2. Open `index.html` in your browser.
+3. Upload MP3 or MP4 files.
+4. Manage playlist using controls.
+5. Enjoy circular playback.
 
-Infinite playlist looping
+---
 
-Dynamic deletion without restructuring
-
-🖥 UI Features
-
-Dark themed modern interface
-
-Responsive design (Desktop, Tablet, Mobile supported)
-
-Queue highlighting for currently playing media
-
-Rotating playlist order display
-
-Playback indicator for active media
-
-🧠 Data Structures Used
-Circular Doubly Linked List
-
-Used for playlist management to allow:
-
-Bidirectional traversal
-
-Continuous looping playback
-
-Efficient node insertion and deletion
-
-Dynamic reordering of playlist
-
-📱 Responsive Design
-
-The interface adapts to different screen sizes using:
-
-Flexbox Layout
-
-Media Queries
-
-Mobile-friendly controls
-
-🛠 Technologies Used
-
-HTML5
-
-CSS3 (Flexbox + Responsive Design)
-
-JavaScript (ES6)
-
-HTML Media API
-
-DOM Manipulation
-
-⚙ How It Works
-
-User uploads MP3 or MP4 files.
-
-Files are converted into temporary playable URLs.
-
-Each file is inserted into a circular doubly linked list.
-
-The media player loads files dynamically.
-
-Playlist order updates based on current playback position.
-
-🎯 Learning Outcomes
+## 🎯 Learning Outcomes
 
 This project demonstrates:
 
-Practical implementation of linked lists in UI applications
+- Practical implementation of linked lists
+- Media handling using JavaScript
+- Dynamic DOM rendering
+- Event-driven programming
+- Responsive UI design
 
-Media handling using JavaScript
+---
 
-Dynamic DOM rendering
+## 💡 Future Improvements
 
-Responsive web design principles
+- Shuffle Mode
+- Repeat Modes
+- Drag and Drop Playlist Reordering
+- Playlist Saving Using Local Storage
+- Audio Visualizer
+- Multiple Playlist Support
 
-Event-driven programming
+---
 
-💡 Future Improvements (Optional)
+## 👨‍💻 Author
 
-Shuffle mode
-
-Repeat modes
-
-Drag and drop playlist reordering
-
-Playlist saving using local storage
-
-Audio visualizer
-
-Multiple playlist support
-
-👨‍💻 Author
-
-Kushal Batra
-
+**Kushal Batra**  
 BS Programming & Data Science – IIT Madras
+
+---
